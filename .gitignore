@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# API Keys & Secrets
+*.key
+*.secret
+.env
+credentials.json
+service-account.json
+
+# Data files (too large for GitHub)
+*.csv
+*.json
+*.db
+*.sqlite
+
+# PDF documents
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
